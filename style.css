@@ -1,0 +1,38 @@
+* {
+  box-sizing: border-box;
+}
+.text1 {
+  text-decoration: none;
+  font-size: 15px;
+  color: rgb(65, 61, 61);
+}
+.text1:hover {
+  color: orange;
+}
+.text2 {
+  text-decoration: none;
+  font-size: 15px;
+  color: rgba(255, 153, 0, 0.87);
+  background-color: bisque;
+  border-radius: 15px;
+}
+.text2:hover {
+  color: #fff0dc;
+  background-color: orange;
+}
+.bgr {
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.96) 20%,
+    orange 30%,
+    rgba(255, 255, 255, 0.96) 20%,
+    rgba(255, 255, 255, 0.96) 20%
+  );
+}
+body {
+  background: linear-gradient(to right, white 55%, rgb(255, 102, 0));
+}
+.img1 {
+  background-size: cover;
+  background-image: url(images/image1.png);
+}
